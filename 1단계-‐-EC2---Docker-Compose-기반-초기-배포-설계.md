@@ -444,10 +444,9 @@ Serverless 구조로 변경할 경우 Redis와 DB 분리 등 추가적인 리팩
 
 주요 이유는 다음과 같다.
 
-1. 기존 AWS 사용 경험으로 학습 비용이 낮다.
-2. 카카오 OAuth 및 EC2/Nginx 관련 국내 트러블슈팅 자료가 많다.
-3. 현재 Docker Compose 구조를 거의 그대로 배포할 수 있다.
-4. V1 규모에서는 복잡한 Managed Service 없이 구성할 수 있다.
+1. 카카오 OAuth 및 EC2/Nginx 관련 국내 트러블슈팅 자료가 많다.
+2. 현재 Docker Compose 구조를 거의 그대로 배포할 수 있다.
+3. V1 규모에서는 복잡한 Managed Service 없이 구성할 수 있다.
 
 ## 5. 배포 빈도
 
